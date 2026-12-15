@@ -1,1 +1,19 @@
 # acl-knee-tracking
+
+Leveraging [OpenPose](https://github.com/cmu-perceptual-computing-lab/openpose) to track knee flexion angle in real-time
+during a Drop Vertical Jump (DVJ) to asess Anterior Cruciate Ligament injury risk. The system consisted in `bash` commands, 
+`python` scripts and `pyrealsense2` to stream RGB and depth from a single [Intel RealSense L515 LiDAR Camera](https://www.realsenseai.com/wp-content/uploads/2025/06/Intel_RealSense_LiDAR_L515_Datasheet_Rev003.pdf).
+
+## Results
+
+Real-time skeleton streaming using `OpenPose`. 
+<div align="center"><img src="figs/fig1.png" width="30%"></div>
+
+Real-time pipeline for knee angle biofeedback. 
+<div align="center"><img src="figs/fig2.png" width="100%"></div>
+
+`OpenPose` and LiDAR streaming during a half squat.
+<div align="center"><img src="figs/fig3.png" width="100%"></div>
+
+Real-time knee angle tracking during a Drop Vertical Jump (DVJ).
+<div align="center"><img src="figs/fig4.png" width="30%"></div>
