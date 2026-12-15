@@ -1,7 +1,7 @@
 # acl-knee-tracking
 
 Leveraging [OpenPose](https://github.com/cmu-perceptual-computing-lab/openpose) to track knee flexion angle in real-time
-during a Drop Vertical Jump (DVJ) to assess Anterior Cruciate Ligament injury risk. The system consisted in `bash` commands, 
+during a Drop Vertical Jump (DVJ) to assess Anterior Cruciate Ligament (ACL) injury risk. The system consisted in `bash` commands, 
 `python` scripts, and `pyrealsense2` to stream both RGB and depth images from a single [Intel RealSense L515 LiDAR Camera](https://www.realsenseai.com/wp-content/uploads/2025/06/Intel_RealSense_LiDAR_L515_Datasheet_Rev003.pdf).
 
 ## Results
