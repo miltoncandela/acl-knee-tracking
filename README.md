@@ -21,4 +21,4 @@ Real-time knee angle tracking during a Drop Vertical Jump (DVJ).
 -----------------
 
 Poster presentation at <em>21<sup>st</sup> Expo Ingenierias</em> and <em>BMEX: Engineering and Health Sciences Symposium</em>
-(Monterrey, Mexico, 2023) as [<em>Real-Time Knee Flexion Angle for Anterior Cruciate Ligament Injury using Computer Vision</em>](https://miltoncandela.com/pres_2023bmex_knee.pdf) (in Spanish) [poster](pres_2023bmex_knee_poster.pdf).
+(Monterrey, Mexico, 2023) as [<em>Real-Time Knee Flexion Angle for Anterior Cruciate Ligament Injury using Computer Vision</em>](https://miltoncandela.com/pres_2023bmex_knee.pdf) (in Spanish) [[poster]](pres_2023bmex_knee_poster.pdf).
